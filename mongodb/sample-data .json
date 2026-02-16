@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Project Approval",
+    "description": "Approval workflow for new projects",
+    "status": "Pending"
+  },
+  {
+    "title": "Leave Request",
+    "description": "Employee leave approval workflow",
+    "status": "Approved"
+  }
+]
